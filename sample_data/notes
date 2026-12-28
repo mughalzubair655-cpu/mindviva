@@ -1,0 +1,5 @@
+Python basics. A list is an ordered, mutable collection. A tuple is ordered but immutable.
+A dictionary stores key-value pairs and gives fast lookup by key. A function is a reusable
+block of code defined with def. Exceptions are handled with try and except.
+Streamlit is a Python library for building web apps. It reruns the script on each interaction,
+so st.session_state is used to keep values between reruns.
